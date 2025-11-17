@@ -1,5 +1,6 @@
 ./test_video/*
 
-./uploads/*
+uploads/*
 
 node_modules
+
